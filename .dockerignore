@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+test_app.py
+README.md
+.gitignore
+.dockerignore
+Dockerfile
+.git/
+.env
+.DS_Store
